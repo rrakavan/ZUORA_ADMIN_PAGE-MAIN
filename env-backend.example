@@ -1,0 +1,16 @@
+# Backend Environment Variables
+# Copy this file to .env and fill in your actual Zuora credentials
+
+# Zuora API Configuration
+ZUORA_BASE_URL=https://rest.sandbox.zuora.com
+ZUORA_CLIENT_ID=your_client_id_here
+ZUORA_CLIENT_SECRET=your_client_secret_here
+ZUORA_TENANT_ID=your_tenant_id_here
+
+# Server Configuration
+PORT=4000
+
+
+
+
+
